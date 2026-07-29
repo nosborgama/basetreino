@@ -1,0 +1,21 @@
+# Dependências
+node_modules/
+.pnpm-store/
+
+# Arquivos de ambiente e segredos
+.env
+.env.local
+*.pem
+
+# Builds e artefatos
+dist/
+build/
+.next/
+*.apk
+*.ipa
+
+# IDEs e Sistema Operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
